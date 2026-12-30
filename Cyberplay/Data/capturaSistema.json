@@ -1,19 +1,33 @@
 {
-  "FechaHora": "2026-11-08T18:10:57.8731161-04:00",
-  "NumeroCaja": 205,
-  "Cajero": "admin",
+  "FechaHora": "2026-11-04T20:32:29.8911084-04:00",
+  "NumeroCaja": 202,
+  "Cajero": "fernando",
   "Equipos": [
+    {
+      "NumeroEquipo": 6,
+      "TipoEquipo": "PS4",
+      "Estado": "Pausada",
+      "NombreCuenta": "invitado",
+      "HoraInicio": "2026-11-04T19:12:52.0043218-04:00",
+      "TiempoJugado": "01:19:11.9174146",
+      "TiempoRestante": "00:00:00",
+      "Tarifa": "M2",
+      "TotalTiempo": 15.0,
+      "TotalProductos": 2.5,
+      "TotalGeneral": 17.5,
+      "Nota": null
+    },
     {
       "NumeroEquipo": 12,
       "TipoEquipo": "PS4",
-      "Estado": "Jugando",
+      "Estado": "Pausada",
       "NombreCuenta": "invitado",
-      "HoraInicio": "2026-11-08T18:09:08.6796851-04:00",
-      "TiempoJugado": "00:01:49.1934310",
-      "TiempoRestante": "00:00:00",
+      "HoraInicio": "2026-11-04T18:19:04.5650778-04:00",
+      "TiempoJugado": "01:30:00.5127859",
+      "TiempoRestante": "-00:00:00.5127859",
       "Tarifa": "M2",
-      "TotalTiempo": 0.0,
-      "TotalProductos": 15.0,
+      "TotalTiempo": 15.0,
+      "TotalProductos": 0.0,
       "TotalGeneral": 15.0,
       "Nota": null
     }

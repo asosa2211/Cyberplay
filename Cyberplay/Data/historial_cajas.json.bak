@@ -1789,41 +1789,5 @@
     "TotalCobrado": 57.0,
     "Abierta": false,
     "NumeroCaja": 202
-  },
-  {
-    "Nombre": "Caja Principal",
-    "Cajero": "admin",
-    "FechaApertura": "2026-11-05T07:15:20.4901552-04:00",
-    "FechaCierre": "2026-11-05T20:20:45.4530292-04:00",
-    "TotalCobrado": 25.0,
-    "Abierta": false,
-    "NumeroCaja": 203
-  },
-  {
-    "Nombre": "Caja Principal",
-    "Cajero": "admin",
-    "FechaApertura": "2026-11-05T20:20:51.0997546-04:00",
-    "FechaCierre": "2026-11-05T22:48:11.2191063-04:00",
-    "TotalCobrado": 64.0,
-    "Abierta": false,
-    "NumeroCaja": 204
-  },
-  {
-    "Nombre": "Caja Principal",
-    "Cajero": "admin",
-    "FechaApertura": "2026-11-05T22:48:20.812317-04:00",
-    "FechaCierre": "2026-11-08T18:11:31.4925619-04:00",
-    "TotalCobrado": 45.0,
-    "Abierta": false,
-    "NumeroCaja": 205
-  },
-  {
-    "Nombre": "Caja Principal",
-    "Cajero": "admin",
-    "FechaApertura": "2026-11-08T18:11:35.7976167-04:00",
-    "FechaCierre": "2026-11-08T18:17:44.5846372-04:00",
-    "TotalCobrado": 8.0,
-    "Abierta": false,
-    "NumeroCaja": 206
   }
 ]
