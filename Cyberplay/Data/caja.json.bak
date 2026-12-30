@@ -1,9 +1,9 @@
 {
   "Nombre": "Caja Principal",
   "Cajero": "admin",
-  "FechaApertura": "2026-11-05T07:15:20.4901552-04:00",
+  "FechaApertura": "2026-11-08T18:31:16.2795377-04:00",
   "FechaCierre": null,
-  "TotalCobrado": 25.0,
+  "TotalCobrado": 0.0,
   "Abierta": true,
-  "NumeroCaja": 203
+  "NumeroCaja": 12
 }

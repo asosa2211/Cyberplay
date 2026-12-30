@@ -857,8 +857,8 @@ ActualizarUITransferida()
             // BOTON
             // =====================
 
-            //btnIniciar.Text =
-             //   "Pausar";
+            pbPlay.Image =
+                Properties.Resources.imgPause;
 
             // =====================
             // COLOR
@@ -871,6 +871,9 @@ ActualizarUITransferida()
                 Mostrar3M();
             if (rb4M.Checked)
                 Mostrar4M();
+
+            ActualizarIndicadorNota();
+            ActualizarIndicadorCarrito();
 
             // =====================
             // TIMER
@@ -969,8 +972,9 @@ ActualizarUITransferida()
             // BOTON
             // =====================
 
-            //btnIniciar.Text =
-               // "Iniciar";
+            pbPlay.Image = Properties.Resources.imgPlay;
+            ActualizarIndicadorNota();
+            ActualizarIndicadorCarrito();
 
             // =====================
             // RADIOBUTTONS

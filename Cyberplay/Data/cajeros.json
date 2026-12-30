@@ -2,13 +2,19 @@
   {
     "Usuario": "admin",
     "NombreCompleto": "Administrador",
-    "Password": "root123",
+    "Password": "123",
     "Rol": 0
   },
   {
-    "Usuario": "fernando",
-    "NombreCompleto": "Fernando",
-    "Password": "fernando",
+    "Usuario": "juan",
+    "NombreCompleto": "Juan Perez",
+    "Password": "123",
+    "Rol": 1
+  },
+  {
+    "Usuario": "maria",
+    "NombreCompleto": "Maria Lopez",
+    "Password": "123",
     "Rol": 1
   }
 ]
