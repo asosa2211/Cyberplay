@@ -1,0 +1,21 @@
+{
+  "FechaHora": "2026-12-30T19:55:32.4320657-04:00",
+  "NumeroCaja": 12,
+  "Cajero": "admin",
+  "Equipos": [
+    {
+      "NumeroEquipo": 8,
+      "TipoEquipo": "PS4",
+      "Estado": "Jugando",
+      "NombreCuenta": "invitado",
+      "HoraInicio": "2026-12-30T19:53:53.038824-04:00",
+      "TiempoJugado": "00:01:39.3932417",
+      "TiempoRestante": "00:00:00",
+      "Tarifa": "M2",
+      "TotalTiempo": 0.0,
+      "TotalProductos": 5.0,
+      "TotalGeneral": 5.0,
+      "Nota": null
+    }
+  ]
+}

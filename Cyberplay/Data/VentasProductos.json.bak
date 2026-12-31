@@ -82,5 +82,26 @@
     "Aproximado": 0.0,
     "Diferencia": 0.0,
     "Detalle": "peque"
+  },
+  {
+    "Id": "e4267f58-efd4-4e44-ac1d-340fd78a376d",
+    "Producto": "peque",
+    "Cantidad": 2,
+    "PrecioUnitario": 5.0,
+    "Utilidad": 4.0,
+    "Total": 10.0,
+    "Fecha": "2026-11-08T18:30:43.2986371-04:00",
+    "Cajero": "admin",
+    "Categoria": "Bebidas",
+    "NumeroCaja": 11,
+    "TipoVenta": 0,
+    "CobradaEnSesion": false,
+    "ContadorInicial": 0,
+    "ContadorFinal": 0,
+    "TotalCopias": 0,
+    "Promedio": 0.0,
+    "Aproximado": 0.0,
+    "Diferencia": 0.0,
+    "Detalle": "peque"
   }
 ]

@@ -820,11 +820,9 @@ ActualizarUITransferida()
     == TimeSpan.Zero)
             {
                 rbLibre.Checked = true;
-                iniciar1HoraToolStripMenuItem.Enabled = false;
-                iniciar30MinToolStripMenuItem.Enabled = false;
-                aumentar1HoraToolStripMenuItem.Enabled = false;
-                aumentar30MinToolStripMenuItem.Enabled = false;
-                aumentar5MinToolStripMenuItem.Enabled = false;
+                tsmIniciar.Enabled = false;
+                tsmAumentar.Enabled = false;
+
             }
             else
             {
@@ -837,11 +835,9 @@ ActualizarUITransferida()
                             @"hh\:mm\:ss");
                 CentrarControl(lblTiempoLimite);
                 //volveraqui
-                iniciar1HoraToolStripMenuItem.Enabled = false;
-                iniciar30MinToolStripMenuItem.Enabled = false;
-                aumentar1HoraToolStripMenuItem.Enabled = true;
-                aumentar30MinToolStripMenuItem.Enabled = true;
-                aumentar5MinToolStripMenuItem.Enabled = true;
+                tsmIniciar.Enabled = false;
+                tsmAumentar.Enabled = true;
+                
             }
 
             // =====================
@@ -985,11 +981,9 @@ ActualizarUITransferida()
 
             rb2M.Checked =
                 true;
-            iniciar1HoraToolStripMenuItem.Enabled = true;
-            iniciar30MinToolStripMenuItem.Enabled = true;
-            aumentar1HoraToolStripMenuItem.Enabled = false;
-            aumentar30MinToolStripMenuItem.Enabled = false;
-            aumentar5MinToolStripMenuItem.Enabled = false;
+            tsmIniciar.Enabled = true;
+            tsmAumentar.Enabled = false;
+
         }
         private void ucPS4_Load(object sender, EventArgs e)
         {
@@ -1085,8 +1079,8 @@ ActualizarUITransferida()
                     if (rb4M.Checked)
                         Mostrar4M();*/
                     //AplicarColorTarifaSeleccionada();
-                    iniciar1HoraToolStripMenuItem.Enabled = false;
-                    iniciar30MinToolStripMenuItem.Enabled = false;
+                    tsmIniciar.Enabled = false;
+                   
                 }
 
                 //TIEMPO LIMITADO
@@ -1112,14 +1106,9 @@ ActualizarUITransferida()
                             sesion.TiempoLimite
                             .ToString(@"hh\:mm\:ss");
                         CentrarControl(lblTiempoLimite);
-                        
-
-                        aumentar1HoraToolStripMenuItem.Enabled = true;
-                        aumentar30MinToolStripMenuItem.Enabled = true;
-                        aumentar5MinToolStripMenuItem.Enabled = true;
-
-                        iniciar1HoraToolStripMenuItem.Enabled = false;
-                        iniciar30MinToolStripMenuItem.Enabled = false;
+             
+                        tsmIniciar.Enabled = false;
+                        tsmAumentar.Enabled = true;
 
                     }
                     else
@@ -1574,6 +1563,7 @@ ActualizarUITransferida()
         }
         private void timer_Tick(object sender, EventArgs e)
         {
+           
             CentrarControl(lblUsuario);
             CentrarControl(lblCronometro);
             CentrarControl(lblTiempoJugado);
@@ -1745,9 +1735,7 @@ ActualizarUITransferida()
 
             if (rbLibre.Checked)
             {
-                aumentar1HoraToolStripMenuItem.Enabled = false;
-                aumentar30MinToolStripMenuItem.Enabled = false;  
-                aumentar5MinToolStripMenuItem.Enabled = false;
+                tsmAumentar.Enabled = false;
 
                 if (sesion != null)
                 {
@@ -1818,9 +1806,7 @@ ActualizarUITransferida()
                     .ToString(@"hh\:mm\:ss");
                 CentrarControl(lblTiempoLimite);
 
-                aumentar1HoraToolStripMenuItem.Enabled = true;
-                aumentar30MinToolStripMenuItem.Enabled = true;
-                aumentar5MinToolStripMenuItem.Enabled = true;
+               tsmAumentar.Enabled = true;
                 NotificarEstadoSesionCambiado();
             }
             else
@@ -2194,11 +2180,9 @@ ActualizarUITransferida()
                 return;
             }
 
-            iniciar1HoraToolStripMenuItem.Enabled = false;
-            iniciar30MinToolStripMenuItem.Enabled = false;
-            aumentar1HoraToolStripMenuItem.Enabled = true;
-            aumentar30MinToolStripMenuItem.Enabled = true;
-            aumentar5MinToolStripMenuItem.Enabled = true;
+            tsmIniciar.Enabled = false;
+            
+           tsmAumentar.Enabled = true;
 
             // =====================
             // SI YA EXISTE SESION
@@ -2268,11 +2252,9 @@ ActualizarUITransferida()
                 return;
             }
 
-            iniciar1HoraToolStripMenuItem.Enabled = false;
-            iniciar30MinToolStripMenuItem.Enabled = false;
-            aumentar1HoraToolStripMenuItem.Enabled = true;
-            aumentar30MinToolStripMenuItem.Enabled = true;
-            aumentar5MinToolStripMenuItem.Enabled = true;
+            tsmIniciar.Enabled = false;
+           
+            tsmAumentar.Enabled = true;
 
             // =====================
             // SI YA EXISTE SESION
@@ -2490,8 +2472,8 @@ ActualizarUITransferida()
                     if (rb4M.Checked)
                         Mostrar4M();*/
                     //AplicarColorTarifaSeleccionada();
-                    iniciar1HoraToolStripMenuItem.Enabled = false;
-                    iniciar30MinToolStripMenuItem.Enabled = false;
+                    tsmIniciar.Enabled = false;
+                    
                 }
 
                 //TIEMPO LIMITADO
@@ -2519,12 +2501,10 @@ ActualizarUITransferida()
                         CentrarControl(lblTiempoLimite);
 
 
-                        aumentar1HoraToolStripMenuItem.Enabled = true;
-                        aumentar30MinToolStripMenuItem.Enabled = true;
-                        aumentar5MinToolStripMenuItem.Enabled = true;
+                        tsmAumentar.Enabled = true;
 
-                        iniciar1HoraToolStripMenuItem.Enabled = false;
-                        iniciar30MinToolStripMenuItem.Enabled = false;
+                        tsmIniciar.Enabled = false;
+                       
 
                     }
                     else
@@ -2930,9 +2910,9 @@ ActualizarUITransferida()
 
             ReiniciarUI();
 
-            iniciar1HoraToolStripMenuItem.Enabled = true;
+            tsmIniciar.Enabled = true;
 
-            iniciar30MinToolStripMenuItem.Enabled = true;
+           
 
             NotificarEstadoSesionCambiado();
 
@@ -2995,6 +2975,331 @@ ActualizarUITransferida()
                         ventas);
             }
         }
+
+        private void horaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // =====================
+            // EVITAR DURANTE RESTAURACION
+            // =====================
+
+            if (restaurando)
+            {
+                return;
+            }
+
+            tsmIniciar.Enabled = false;
+           
+            tsmAumentar.Enabled = true;
+
+            // =====================
+            // SI YA EXISTE SESION
+            // =====================
+
+            if (sesion != null)
+            {
+                return;
+            }
+
+            // =====================
+            // TIEMPO
+            // =====================
+
+            TimeSpan tiempo =
+                TimeSpan.FromHours(1);
+
+            // =====================
+            // CREAR SESION
+            // =====================
+
+            sesion =
+                new Sesion(
+                    ObtenerTarifaSeleccionada(),
+                    usuarioInvitado);
+            CongelarTarifasSesion();
+
+            // =====================
+            // INICIAR LIMITADO
+            // =====================
+
+            sesion.IniciarLimitado(
+                tiempo);
+
+            // =====================
+            // UI
+            // =====================
+            restaurando = true;
+            rbLimitado.Checked =
+                true;
+            restaurando = false;
+
+            lblTiempoLimite.Text =
+                tiempo.ToString(
+                    @"hh\:mm\:ss");
+
+            pbPlay.Image = Properties.Resources.imgPause;
+
+            timer.Start();
+
+            AplicarColorTarifaSeleccionada();
+
+            Sonidos.Reproducir("inicio.wav");
+
+
+            CentrarControl(
+                lblTiempoLimite);
+
+            NotificarEstadoSesionCambiado();
+        }
+
+        private void minutosToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            // =====================
+            // EVITAR DURANTE RESTAURACION
+            // =====================
+
+            if (restaurando)
+            {
+                return;
+            }
+
+            tsmIniciar.Enabled = false;
+            
+            tsmAumentar.Enabled = true;
+
+            // =====================
+            // SI YA EXISTE SESION
+            // =====================
+
+            if (sesion != null)
+            {
+                return;
+            }
+
+            // =====================
+            // TIEMPO
+            // =====================
+
+            TimeSpan tiempo =
+                TimeSpan.FromMinutes(30);
+
+            // =====================
+            // CREAR SESION
+            // =====================
+
+            sesion =
+                new Sesion(
+                    ObtenerTarifaSeleccionada(),
+                    usuarioInvitado);
+            CongelarTarifasSesion();
+
+            // =====================
+            // INICIAR LIMITADO
+            // =====================
+
+            sesion.IniciarLimitado(
+                tiempo);
+
+            // =====================
+            // UI
+            // =====================
+            restaurando = true;
+            rbLimitado.Checked =
+                true;
+            restaurando = false;
+
+            lblTiempoLimite.Text =
+                tiempo.ToString(
+                    @"hh\:mm\:ss");
+
+            pbPlay.Image = Properties.Resources.imgPause;
+
+            timer.Start();
+
+            AplicarColorTarifaSeleccionada();
+
+            Sonidos.Reproducir("inicio.wav");
+
+            CentrarControl(
+                lblTiempoLimite);
+        }
+
+        private void horaToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            AgregarTiempoLimite(TimeSpan.FromHours(1));
+            pbPlay.Image = Properties.Resources.imgPause;
+            pbMoney.Visible = false;
+            CentrarControl(pbPlay);
+        }
+
+        private void minutosToolStripMenuItem4_Click(object sender, EventArgs e)
+        {
+            AgregarTiempoLimite(TimeSpan.FromMinutes(30));
+            pbPlay.Image = Properties.Resources.imgPause;
+            pbMoney.Visible = false;
+            CentrarControl(pbPlay);
+        }
+
+        private void minutosToolStripMenuItem3_Click(object sender, EventArgs e)
+        {
+            AgregarTiempoLimite(TimeSpan.FromMinutes(45));
+            pbPlay.Image = Properties.Resources.imgPause;
+            pbMoney.Visible = false;
+            CentrarControl(pbPlay);
+        }
+
+        private void minutosToolStripMenuItem5_Click(object sender, EventArgs e)
+        {
+            AgregarTiempoLimite(TimeSpan.FromMinutes(15));
+            pbPlay.Image = Properties.Resources.imgPause;
+            pbMoney.Visible = false;
+            CentrarControl(pbPlay);
+        }
+
+        private void minutosToolStripMenuItem2_Click(object sender, EventArgs e)
+        {
+            // =====================
+            // EVITAR DURANTE RESTAURACION
+            // =====================
+
+            if (restaurando)
+            {
+                return;
+            }
+
+            tsmIniciar.Enabled = false;
+
+            tsmAumentar.Enabled = true;
+
+            // =====================
+            // SI YA EXISTE SESION
+            // =====================
+
+            if (sesion != null)
+            {
+                return;
+            }
+
+            // =====================
+            // TIEMPO
+            // =====================
+
+            TimeSpan tiempo =
+                TimeSpan.FromMinutes(45);
+
+            // =====================
+            // CREAR SESION
+            // =====================
+
+            sesion =
+                new Sesion(
+                    ObtenerTarifaSeleccionada(),
+                    usuarioInvitado);
+            CongelarTarifasSesion();
+
+            // =====================
+            // INICIAR LIMITADO
+            // =====================
+
+            sesion.IniciarLimitado(
+                tiempo);
+
+            // =====================
+            // UI
+            // =====================
+            restaurando = true;
+            rbLimitado.Checked =
+                true;
+            restaurando = false;
+
+            lblTiempoLimite.Text =
+                tiempo.ToString(
+                    @"hh\:mm\:ss");
+
+            pbPlay.Image = Properties.Resources.imgPause;
+
+            timer.Start();
+
+            AplicarColorTarifaSeleccionada();
+
+            Sonidos.Reproducir("inicio.wav");
+
+            CentrarControl(
+                lblTiempoLimite);
+        }
+
+        private void minutosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // =====================
+            // EVITAR DURANTE RESTAURACION
+            // =====================
+
+            if (restaurando)
+            {
+                return;
+            }
+
+            tsmIniciar.Enabled = false;
+
+            tsmAumentar.Enabled = true;
+
+            // =====================
+            // SI YA EXISTE SESION
+            // =====================
+
+            if (sesion != null)
+            {
+                return;
+            }
+
+            // =====================
+            // TIEMPO
+            // =====================
+
+            TimeSpan tiempo =
+                TimeSpan.FromMinutes(15);
+
+            // =====================
+            // CREAR SESION
+            // =====================
+
+            sesion =
+                new Sesion(
+                    ObtenerTarifaSeleccionada(),
+                    usuarioInvitado);
+            CongelarTarifasSesion();
+
+            // =====================
+            // INICIAR LIMITADO
+            // =====================
+
+            sesion.IniciarLimitado(
+                tiempo);
+
+            // =====================
+            // UI
+            // =====================
+            restaurando = true;
+            rbLimitado.Checked =
+                true;
+            restaurando = false;
+
+            lblTiempoLimite.Text =
+                tiempo.ToString(
+                    @"hh\:mm\:ss");
+
+            pbPlay.Image = Properties.Resources.imgPause;
+
+            timer.Start();
+
+            AplicarColorTarifaSeleccionada();
+
+            Sonidos.Reproducir("inicio.wav");
+
+            CentrarControl(
+                lblTiempoLimite);
+        }
     }
-    
 }
+
+    
+

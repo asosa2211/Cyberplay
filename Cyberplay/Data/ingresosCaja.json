@@ -222,5 +222,103 @@
     "Monto": 0.0,
     "Cajero": "admin",
     "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T18:50:50.5689367-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:00:32.1326625-04:00",
+    "Concepto": "Cobro sesión: 9 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:00:34.3690152-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:34:26.7284882-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:34:28.2510027-04:00",
+    "Concepto": "Cobro sesión: 9 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:34:30.808501-04:00",
+    "Concepto": "Cobro sesión: 10 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:39:50.9441836-04:00",
+    "Concepto": "Cobro sesión: 7 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:51:37.3705093-04:00",
+    "Concepto": "Cobro sesión: 7 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:51:42.8491625-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:51:45.2785382-04:00",
+    "Concepto": "Cobro sesión: 9 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:51:49.0321203-04:00",
+    "Concepto": "Cobro sesión: 10 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:56:57.1618496-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 7.5,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T19:59:38.1351133-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
+  },
+  {
+    "Fecha": "2026-12-30T20:01:40.1210313-04:00",
+    "Concepto": "Cobro sesión: 8 | PS4",
+    "Monto": 0.0,
+    "Cajero": "admin",
+    "NumeroCaja": 12
   }
 ]

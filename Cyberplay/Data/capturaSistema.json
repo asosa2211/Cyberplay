@@ -1,5 +1,5 @@
 {
-  "FechaHora": "2026-12-30T18:44:46.5480396-04:00",
+  "FechaHora": "2026-12-30T19:56:32.4335092-04:00",
   "NumeroCaja": 12,
   "Cajero": "admin",
   "Equipos": [
@@ -7,14 +7,14 @@
       "NumeroEquipo": 8,
       "TipoEquipo": "PS4",
       "Estado": "Jugando",
-      "NombreCuenta": "invitado",
-      "HoraInicio": "2026-12-30T18:44:43.9683746-04:00",
-      "TiempoJugado": "00:00:02.5796650",
+      "NombreCuenta": "causa",
+      "HoraInicio": "2026-12-30T19:53:53.038824-04:00",
+      "TiempoJugado": "00:02:39.3946852",
       "TiempoRestante": "00:00:00",
       "Tarifa": "M2",
-      "TotalTiempo": 0.0,
-      "TotalProductos": 0.0,
-      "TotalGeneral": 0.0,
+      "TotalTiempo": 2.5,
+      "TotalProductos": 5.0,
+      "TotalGeneral": 7.5,
       "Nota": null
     }
   ]

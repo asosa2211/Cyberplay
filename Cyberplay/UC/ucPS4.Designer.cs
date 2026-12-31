@@ -36,11 +36,6 @@
             this.rb4M = new System.Windows.Forms.RadioButton();
             this.pnlPrincipal = new System.Windows.Forms.Panel();
             this.cmsSesion = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.iniciar1HoraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.iniciar30MinToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aumentar1HoraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aumentar30MinToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aumentar5MinToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiVenderProducto = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuAgregarNota = new System.Windows.Forms.ToolStripMenuItem();
             this.pbMoney = new System.Windows.Forms.PictureBox();
@@ -59,6 +54,16 @@
             this.timer = new System.Windows.Forms.Timer(this.components);
             this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
             this.toolTip2 = new System.Windows.Forms.ToolTip(this.components);
+            this.tsmIniciar = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.horaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmAumentar = new System.Windows.Forms.ToolStripMenuItem();
+            this.horaToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem3 = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem4 = new System.Windows.Forms.ToolStripMenuItem();
+            this.minutosToolStripMenuItem5 = new System.Windows.Forms.ToolStripMenuItem();
             this.pnlTarifas.SuspendLayout();
             this.pnlPrincipal.SuspendLayout();
             this.cmsSesion.SuspendLayout();
@@ -147,53 +152,12 @@
             // cmsSesion
             // 
             this.cmsSesion.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.iniciar1HoraToolStripMenuItem,
-            this.iniciar30MinToolStripMenuItem,
-            this.aumentar1HoraToolStripMenuItem,
-            this.aumentar30MinToolStripMenuItem,
-            this.aumentar5MinToolStripMenuItem,
+            this.tsmIniciar,
+            this.tsmAumentar,
             this.tsmiVenderProducto,
             this.mnuAgregarNota});
             this.cmsSesion.Name = "cmsSesion";
-            this.cmsSesion.Size = new System.Drawing.Size(188, 158);
-            // 
-            // iniciar1HoraToolStripMenuItem
-            // 
-            this.iniciar1HoraToolStripMenuItem.Name = "iniciar1HoraToolStripMenuItem";
-            this.iniciar1HoraToolStripMenuItem.Size = new System.Drawing.Size(187, 22);
-            this.iniciar1HoraToolStripMenuItem.Text = "Iniciar: 1 hora";
-            this.iniciar1HoraToolStripMenuItem.Click += new System.EventHandler(this.iniciar1HoraToolStripMenuItem_Click);
-            // 
-            // iniciar30MinToolStripMenuItem
-            // 
-            this.iniciar30MinToolStripMenuItem.Name = "iniciar30MinToolStripMenuItem";
-            this.iniciar30MinToolStripMenuItem.Size = new System.Drawing.Size(187, 22);
-            this.iniciar30MinToolStripMenuItem.Text = "Iniciar: 30 min";
-            this.iniciar30MinToolStripMenuItem.Click += new System.EventHandler(this.iniciar30MinToolStripMenuItem_Click);
-            // 
-            // aumentar1HoraToolStripMenuItem
-            // 
-            this.aumentar1HoraToolStripMenuItem.Enabled = false;
-            this.aumentar1HoraToolStripMenuItem.Name = "aumentar1HoraToolStripMenuItem";
-            this.aumentar1HoraToolStripMenuItem.Size = new System.Drawing.Size(187, 22);
-            this.aumentar1HoraToolStripMenuItem.Text = "Aumentar: 1 hora";
-            this.aumentar1HoraToolStripMenuItem.Click += new System.EventHandler(this.aumentar1HoraToolStripMenuItem_Click);
-            // 
-            // aumentar30MinToolStripMenuItem
-            // 
-            this.aumentar30MinToolStripMenuItem.Enabled = false;
-            this.aumentar30MinToolStripMenuItem.Name = "aumentar30MinToolStripMenuItem";
-            this.aumentar30MinToolStripMenuItem.Size = new System.Drawing.Size(187, 22);
-            this.aumentar30MinToolStripMenuItem.Text = "Aumentar: 30 min";
-            this.aumentar30MinToolStripMenuItem.Click += new System.EventHandler(this.aumentar30MinToolStripMenuItem_Click);
-            // 
-            // aumentar5MinToolStripMenuItem
-            // 
-            this.aumentar5MinToolStripMenuItem.Enabled = false;
-            this.aumentar5MinToolStripMenuItem.Name = "aumentar5MinToolStripMenuItem";
-            this.aumentar5MinToolStripMenuItem.Size = new System.Drawing.Size(187, 22);
-            this.aumentar5MinToolStripMenuItem.Text = "Aumentar: 5 min";
-            this.aumentar5MinToolStripMenuItem.Click += new System.EventHandler(this.aumentar5MinToolStripMenuItem_Click);
+            this.cmsSesion.Size = new System.Drawing.Size(188, 114);
             // 
             // tsmiVenderProducto
             // 
@@ -377,6 +341,85 @@
             this.timer.Interval = 1000;
             this.timer.Tick += new System.EventHandler(this.timer_Tick);
             // 
+            // tsmIniciar
+            // 
+            this.tsmIniciar.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.horaToolStripMenuItem,
+            this.minutosToolStripMenuItem2,
+            this.minutosToolStripMenuItem1,
+            this.minutosToolStripMenuItem});
+            this.tsmIniciar.Name = "tsmIniciar";
+            this.tsmIniciar.Size = new System.Drawing.Size(187, 22);
+            this.tsmIniciar.Text = "Iniciar";
+            // 
+            // minutosToolStripMenuItem
+            // 
+            this.minutosToolStripMenuItem.Name = "minutosToolStripMenuItem";
+            this.minutosToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem.Text = "15 minutos";
+            this.minutosToolStripMenuItem.Click += new System.EventHandler(this.minutosToolStripMenuItem_Click);
+            // 
+            // minutosToolStripMenuItem1
+            // 
+            this.minutosToolStripMenuItem1.Name = "minutosToolStripMenuItem1";
+            this.minutosToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem1.Text = "30 minutos";
+            this.minutosToolStripMenuItem1.Click += new System.EventHandler(this.minutosToolStripMenuItem1_Click);
+            // 
+            // minutosToolStripMenuItem2
+            // 
+            this.minutosToolStripMenuItem2.Name = "minutosToolStripMenuItem2";
+            this.minutosToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem2.Text = "45 minutos";
+            this.minutosToolStripMenuItem2.Click += new System.EventHandler(this.minutosToolStripMenuItem2_Click);
+            // 
+            // horaToolStripMenuItem
+            // 
+            this.horaToolStripMenuItem.Name = "horaToolStripMenuItem";
+            this.horaToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.horaToolStripMenuItem.Text = "1 hora";
+            this.horaToolStripMenuItem.Click += new System.EventHandler(this.horaToolStripMenuItem_Click);
+            // 
+            // tsmAumentar
+            // 
+            this.tsmAumentar.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.horaToolStripMenuItem1,
+            this.minutosToolStripMenuItem3,
+            this.minutosToolStripMenuItem4,
+            this.minutosToolStripMenuItem5});
+            this.tsmAumentar.Enabled = false;
+            this.tsmAumentar.Name = "tsmAumentar";
+            this.tsmAumentar.Size = new System.Drawing.Size(187, 22);
+            this.tsmAumentar.Text = "Aumentar";
+            // 
+            // horaToolStripMenuItem1
+            // 
+            this.horaToolStripMenuItem1.Name = "horaToolStripMenuItem1";
+            this.horaToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
+            this.horaToolStripMenuItem1.Text = "1 hora";
+            this.horaToolStripMenuItem1.Click += new System.EventHandler(this.horaToolStripMenuItem1_Click);
+            // 
+            // minutosToolStripMenuItem3
+            // 
+            this.minutosToolStripMenuItem3.Name = "minutosToolStripMenuItem3";
+            this.minutosToolStripMenuItem3.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem3.Text = "45 minutos";
+            this.minutosToolStripMenuItem3.Click += new System.EventHandler(this.minutosToolStripMenuItem3_Click);
+            // 
+            // minutosToolStripMenuItem4
+            // 
+            this.minutosToolStripMenuItem4.Name = "minutosToolStripMenuItem4";
+            this.minutosToolStripMenuItem4.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem4.Text = "30 minutos";
+            this.minutosToolStripMenuItem4.Click += new System.EventHandler(this.minutosToolStripMenuItem4_Click);
+            // 
+            // minutosToolStripMenuItem5
+            // 
+            this.minutosToolStripMenuItem5.Name = "minutosToolStripMenuItem5";
+            this.minutosToolStripMenuItem5.Size = new System.Drawing.Size(180, 22);
+            this.minutosToolStripMenuItem5.Text = "15 minutos";
+            this.minutosToolStripMenuItem5.Click += new System.EventHandler(this.minutosToolStripMenuItem5_Click);
+            // 
             // ucPS4
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -418,17 +461,22 @@
         private System.Windows.Forms.Timer timer;
         private System.Windows.Forms.ContextMenuStrip cmsSesion;
         private System.Windows.Forms.ToolStripMenuItem tsmiVenderProducto;
-        private System.Windows.Forms.ToolStripMenuItem iniciar1HoraToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem iniciar30MinToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aumentar1HoraToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aumentar30MinToolStripMenuItem;
         private System.Windows.Forms.PictureBox pbNota;
         private System.Windows.Forms.ToolTip toolTip1;
         private System.Windows.Forms.ToolStripMenuItem mnuAgregarNota;
         private System.Windows.Forms.ToolTip toolTip2;
-        private System.Windows.Forms.ToolStripMenuItem aumentar5MinToolStripMenuItem;
         private System.Windows.Forms.PictureBox pbCarrito;
         private System.Windows.Forms.PictureBox pbPlay;
         private System.Windows.Forms.PictureBox pbMoney;
+        private System.Windows.Forms.ToolStripMenuItem tsmIniciar;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem2;
+        private System.Windows.Forms.ToolStripMenuItem horaToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem tsmAumentar;
+        private System.Windows.Forms.ToolStripMenuItem horaToolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem3;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem4;
+        private System.Windows.Forms.ToolStripMenuItem minutosToolStripMenuItem5;
     }
 }
